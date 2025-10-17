@@ -1,0 +1,70 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Crush Calculator 💘 — Teman Dalam Diam</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="top">
+      <div class="brand">
+        <svg viewBox="0 0 24 24" class="logo" aria-hidden><path fill="#FF6FB5" d="M12 21s-7-4.434-9-7.5C1.5 10.5 4 6 8 5c2.3-.6 4 .7 4 0s1.7- .6 4 0c4 1 6.5 5.5 5 8.5C19 16.566 12 21 12 21z"/></svg>
+        <div>
+          <h1>Crush Calculator</h1>
+          <p class="sub">Cek kecocokan, dapatkan pesan manis — dan share ke teman!</p>
+        </div>
+      </div>
+      <button id="themeToggle" aria-label="toggle theme">🌙</button>
+    </header>
+
+    <section class="card form-card">
+      <div class="inputs">
+        <label>
+          Nama Kamu
+          <input id="nameA" type="text" placeholder="cont: Raii" autocomplete="off" />
+        </label>
+        <label>
+          Nama Dia
+          <input id="nameB" type="text" placeholder="cont: kaila" autocomplete="off" />
+        </label>
+      </div>
+
+      <div class="actions">
+        <button id="calcBtn" class="btn primary">Cek Kecocokan 💘</button>
+        <button id="clearBtn" class="btn ghost">Reset</button>
+      </div>
+    </section>
+
+    <section class="card result-card" aria-live="polite">
+      <div id="resultBox" class="result empty">
+        <p class="hint">Hasil akan muncul di sini setelah kamu tekan <strong>“Cek Kecocokan”</strong>.</p>
+      </div>
+
+      <div class="result-actions" id="resultActions" hidden>
+        <button id="shareBtn" class="btn share">Share via WhatsApp</button>
+        <button id="saveBtn" class="btn">Simpan ke Riwayat</button>
+      </div>
+    </section>
+
+    <section class="card history-card">
+      <h3>Riwayat (lokal)</h3>
+      <div id="historyList" class="history-list">
+        <p class="muted">Belum ada riwayat — cek seseorang dulu!</p>
+      </div>
+      <div class="history-actions">
+        <button id="clearHistory" class="btn ghost">Hapus Riwayat</button>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <small>© Teman Dalam Diam — Buat konten yang positif & sopan ✨</small>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
